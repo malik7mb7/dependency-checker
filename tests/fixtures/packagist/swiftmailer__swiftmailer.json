@@ -1,0 +1,37 @@
+{
+  "_fixture": "Trimmed from the public registry response recorded on 2026-12-11.",
+  "package": {
+    "name": "swiftmailer/swiftmailer",
+    "description": "Swiftmailer, free feature-rich PHP mailer",
+    "time": "2011-09-29T17:10:04+00:00",
+    "versions": {
+      "dev-master": {
+        "name": "swiftmailer/swiftmailer",
+        "version": "dev-master",
+        "time": "2021-10-25T07:19:15+00:00"
+      },
+      "v6.3.0": {
+        "name": "swiftmailer/swiftmailer",
+        "version": "v6.3.0",
+        "time": "2021-10-18T15:26:12+00:00"
+      },
+      "v6.2.7": {
+        "name": "swiftmailer/swiftmailer",
+        "version": "v6.2.7",
+        "time": "2021-03-09T12:30:35+00:00"
+      },
+      "v6.2.6": {
+        "name": "swiftmailer/swiftmailer",
+        "version": "v6.2.6",
+        "time": "2021-03-05T12:08:49+00:00"
+      }
+    },
+    "repository": "https://github.com/swiftmailer/swiftmailer",
+    "downloads": {
+      "total": 456770818,
+      "monthly": 2294791,
+      "daily": 103837
+    },
+    "abandoned": "symfony/mailer"
+  }
+}

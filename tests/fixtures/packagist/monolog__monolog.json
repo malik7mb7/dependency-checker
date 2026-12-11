@@ -1,0 +1,41 @@
+{
+  "_fixture": "Trimmed from the public registry response recorded on 2026-12-11.",
+  "package": {
+    "name": "monolog/monolog",
+    "description": "Sends your logs to files, sockets, inboxes, databases and various web services",
+    "time": "2011-09-27T00:35:19+00:00",
+    "versions": {
+      "dev-main": {
+        "name": "monolog/monolog",
+        "version": "dev-main",
+        "time": "2026-12-10T09:22:56+00:00"
+      },
+      "3.13.0": {
+        "name": "monolog/monolog",
+        "version": "3.13.0",
+        "time": "2026-11-16T10:43:05+00:00"
+      },
+      "3.12.1": {
+        "name": "monolog/monolog",
+        "version": "3.12.1",
+        "time": "2026-09-29T19:21:12+00:00"
+      },
+      "3.12.0": {
+        "name": "monolog/monolog",
+        "version": "3.12.0",
+        "time": "2026-09-09T08:34:20+00:00"
+      },
+      "3.11.0": {
+        "name": "monolog/monolog",
+        "version": "3.11.0",
+        "time": "2026-09-02T12:39:56+00:00"
+      }
+    },
+    "repository": "https://github.com/Seldaek/monolog",
+    "downloads": {
+      "total": 1159140433,
+      "monthly": 42202615,
+      "daily": 1830256
+    }
+  }
+}

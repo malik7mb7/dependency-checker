@@ -1,0 +1,81 @@
+{
+  "_fixture": "Trimmed from the public registry response recorded on 2026-12-11. Older versions removed except the first upload.",
+  "meta": {
+    "_last-serial": 34432672,
+    "api-version": "1.4"
+  },
+  "name": "flask",
+  "project-status": {
+    "status": "active"
+  },
+  "versions": [
+    "3.1.1",
+    "3.1.2",
+    "3.1.3"
+  ],
+  "files": [
+    {
+      "filename": "Flask-0.1.tar.gz",
+      "upload-time": "2010-04-16T14:29:37.458396Z",
+      "yanked": false,
+      "url": "https://files.pythonhosted.org/packages/6e/49/43b514bfdaf4af12e6ef1f17aa25447157bcbb864c07775dacd72e8c8e02/Flask-0.1.tar.gz",
+      "hashes": {
+        "sha256": "9da884457e910bf0847d396cb4b778ad9f3c3d17db1c5997cb861937bd284237"
+      }
+    },
+    {
+      "filename": "flask-3.1.1-py3-none-any.whl",
+      "upload-time": "2025-05-13T15:01:15.591997Z",
+      "yanked": false,
+      "url": "https://files.pythonhosted.org/packages/3d/68/9d4508e893976286d2ead7f8f571314af6c2037af34853a30fd769c02e9d/flask-3.1.1-py3-none-any.whl",
+      "hashes": {
+        "sha256": "07aae2bb5eaf77993ef57e357491839f5fd9f4dc281593a81a9e4d79a24f295c"
+      }
+    },
+    {
+      "filename": "flask-3.1.1.tar.gz",
+      "upload-time": "2025-05-13T15:01:17.447750Z",
+      "yanked": false,
+      "url": "https://files.pythonhosted.org/packages/c0/de/e47735752347f4128bcf354e0da07ef311a78244eba9e3dc1d4a5ab21a98/flask-3.1.1.tar.gz",
+      "hashes": {
+        "sha256": "284c7b8f2f58cb737f0cf1c30fd7eaf0ccfcde196099d24ecede3fc2005aa59e"
+      }
+    },
+    {
+      "filename": "flask-3.1.2-py3-none-any.whl",
+      "upload-time": "2025-08-19T21:03:19.499263Z",
+      "yanked": false,
+      "url": "https://files.pythonhosted.org/packages/ec/f9/7f9263c5695f4bd0023734af91bedb2ff8209e8de6ead162f35d8dc762fd/flask-3.1.2-py3-none-any.whl",
+      "hashes": {
+        "sha256": "ca1d8112ec8a6158cc29ea4858963350011b5c846a414cdb7a954aa9e967d03c"
+      }
+    },
+    {
+      "filename": "flask-3.1.2.tar.gz",
+      "upload-time": "2025-08-19T21:03:21.205129Z",
+      "yanked": false,
+      "url": "https://files.pythonhosted.org/packages/dc/6d/cfe3c0fcc5e477df242b98bfe186a4c34357b4847e87ecaef04507332dab/flask-3.1.2.tar.gz",
+      "hashes": {
+        "sha256": "bf656c15c80190ed628ad08cdfd3aaa35beb087855e2f494910aa3774cc4fd87"
+      }
+    },
+    {
+      "filename": "flask-3.1.3-py3-none-any.whl",
+      "upload-time": "2026-02-19T05:00:56.027585Z",
+      "yanked": false,
+      "url": "https://files.pythonhosted.org/packages/7f/9c/34f6962f9b9e9c71f6e5ed806e0d0ff03c9d1b0b2340088a0cf4bce09b18/flask-3.1.3-py3-none-any.whl",
+      "hashes": {
+        "sha256": "f4bcbefc124291925f1a26446da31a5178f9483862233b23c0c96a20701f670c"
+      }
+    },
+    {
+      "filename": "flask-3.1.3.tar.gz",
+      "upload-time": "2026-02-19T05:00:57.678803Z",
+      "yanked": false,
+      "url": "https://files.pythonhosted.org/packages/26/00/35d85dcce6c57fdc871f3867d465d780f302a175ea360f62533f12b27e2b/flask-3.1.3.tar.gz",
+      "hashes": {
+        "sha256": "0ef0e52b8a9cd932855379197dd8f94047b359ca0a78695144304cb45f87c9eb"
+      }
+    }
+  ]
+}

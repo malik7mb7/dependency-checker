@@ -1,0 +1,37 @@
+{
+  "_fixture": "Trimmed from the public registry response recorded on 2026-12-11.",
+  "package": {
+    "name": "fzaninotto/faker",
+    "description": "Faker is a PHP library that generates fake data for you.",
+    "time": "2011-11-09T14:18:39+00:00",
+    "versions": {
+      "dev-master": {
+        "name": "fzaninotto/faker",
+        "version": "dev-master",
+        "time": "2020-12-11T09:59:14+00:00"
+      },
+      "v1.9.2": {
+        "name": "fzaninotto/faker",
+        "version": "v1.9.2",
+        "time": "2020-12-11T09:56:16+00:00"
+      },
+      "v1.9.1": {
+        "name": "fzaninotto/faker",
+        "version": "v1.9.1",
+        "time": "2019-12-12T13:22:17+00:00"
+      },
+      "v1.9.0": {
+        "name": "fzaninotto/faker",
+        "version": "v1.9.0",
+        "time": "2019-11-14T13:13:06+00:00"
+      }
+    },
+    "repository": "https://github.com/fzaninotto/Faker",
+    "downloads": {
+      "total": 239368263,
+      "monthly": 937858,
+      "daily": 46823
+    },
+    "abandoned": true
+  }
+}

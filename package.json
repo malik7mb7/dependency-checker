@@ -1,0 +1,49 @@
+{
+  "name": "dependency-checker",
+  "version": "0.1.0",
+  "description": "Check that package names suggested by AI exist on npm, PyPI and Packagist, flag likely typosquats, and find deprecated or abandoned dependencies.",
+  "keywords": [
+    "slopsquatting",
+    "typosquatting",
+    "hallucinated-packages",
+    "supply-chain",
+    "security",
+    "npm",
+    "pypi",
+    "composer",
+    "packagist",
+    "dependencies",
+    "abandoned",
+    "deprecated",
+    "cli"
+  ],
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "malik7mb7",
+  "homepage": "https://github.com/malik7mb7/dependency-checker#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/malik7mb7/dependency-checker.git"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "bin": {
+    "dependency-checker": "src/cli.js"
+  },
+  "files": [
+    "src/"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "readme:check": "node scripts/readme-check.mjs README.md"
+  }
+}
