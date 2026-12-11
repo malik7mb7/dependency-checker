@@ -97,3 +97,7 @@ test("popular lists are valid, normalized and without duplicates", () => {
     }
   }
 });
+
+test("names inherited from Object are not ecosystems", () => {
+  for (const name of ["constructor", "__proto__", "toString", "hasOwnProperty", "valueOf"]) assert.equal(ecosystemOf(name), null, name);
+});

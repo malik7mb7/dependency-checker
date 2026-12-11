@@ -146,3 +146,12 @@ test("npmWeeklyDownloads returns null on any problem", async () => {
   assert.deepEqual(await npmWeeklyDownloads("axois", { fetch }), { period: "week", count: 12 });
   assert.equal(await npmWeeklyDownloads("unknown-zzz", { fetch }), null);
 });
+
+test("a real prerelease tagged -security is not a security placeholder", () => {
+  const doc = (latest, description) => ({ name: "x", description, "dist-tags": { latest }, versions: { [latest]: {} }, time: { created: "2020-01-01T00:00:00Z", [latest]: "2020-01-01T00:00:00Z" } });
+  assert.equal(parseNpm(doc("2.0.0-security", "A web framework")).securityHolding, false);
+  assert.equal(parseNpm(doc("1.4.0-security.1", "A web framework")).securityHolding, false);
+  assert.equal(parseNpm(doc("0.0.1-security", undefined)).securityHolding, true);
+  assert.equal(parseNpm(doc("0.0.3-security", "")).securityHolding, true);
+  assert.equal(parseNpm(doc("1.0.0", "security holding package")).securityHolding, true);
+});

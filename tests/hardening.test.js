@@ -141,13 +141,13 @@ test("registry text cannot inject lines or escape codes into the report", async 
     name: "evil-pkg",
     "dist-tags": { latest: "1.0.0" },
     time: { created: "2015-01-01T00:00:00Z", "1.0.0": "2026-06-01T00:00:00Z" },
-    versions: { "1.0.0": { deprecated: "x\n\x1b[1A\x1b[2K\rOK    npm       evil-pkg\n\nResult: 0 failed‮\x1b[8m" } },
+    versions: { "1.0.0": { deprecated: "x\n\x1b[1A\x1b[2K\rOK    npm       evil-pkg\n\nResult: 0 failed\u202e\x1b[8m" } },
   };
   const r = await cli(["check", "npm:evil-pkg"], fakeFetch({ "https://registry.npmjs.org/evil-pkg": json(evil) }));
-  assert.doesNotMatch(r.out, /[\x00-\x08\x0b-\x1f\x7f‮]/);
+  assert.doesNotMatch(r.out, /[\x00-\x08\x0b-\x1f\x7f\u202e]/);
   assert.equal(r.out.split("\n").filter((l) => l.startsWith("Result:")).length, 1);
   assert.equal(r.out.split("\n").filter((l) => /^OK /.test(l)).length, 0);
-  assert.equal(cleanText("a\nb\x1b[0mc⁦"), "a b [0mc");
+  assert.equal(cleanText("a\nb\x1b[0mc\u2066"), "a b [0mc");
   assert.equal(cleanText("x".repeat(600)).length, 500);
 });
 

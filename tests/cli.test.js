@@ -201,3 +201,15 @@ test("library entry point exports the documented API", async () => {
   const { results } = await lib.checkPackages([{ ecosystem: "npm", name: "express" }], { fetch: fakeFetch(), now: NOW });
   assert.equal(results[0].status, "ok");
 });
+
+test("inherited names as an ecosystem are usage errors, not crashes", async () => {
+  const r = await cli(["check", "constructor:foo"]);
+  assert.equal(r.code, 2);
+  assert.match(r.err, /add an ecosystem prefix/);
+  assert.doesNotMatch(r.err, /Unexpected error|at /);
+  for (const argv of [["check", "-e", "constructor", "x"], ["check", "--private", "constructor:x", "npm:a"], ["check", "--registry", "__proto__=https://mirror.test/", "npm:a"], ["check", "--registry", "constructor=https://mirror.test/", "npm:a"]]) {
+    const e = await cli(argv);
+    assert.equal(e.code, 2, argv.join(" "));
+    assert.doesNotMatch(e.err, /Unexpected error/);
+  }
+});

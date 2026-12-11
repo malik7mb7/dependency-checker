@@ -201,7 +201,8 @@ export function parseNpm(doc) {
     createdAt: toDate(time.created) ?? first,
     lastReleaseAt: last,
     deprecated,
-    securityHolding: (latest != null && /-security$/.test(latest)) || doc?.description === "security holding package",
+    // npm's placeholders are 0.0.x-security; a real package may publish a prerelease such as 2.0.0-security.
+    securityHolding: (latest != null && /^0\.0\.\d+-security$/.test(latest)) || doc?.description === "security holding package",
     unpublished,
   };
 }

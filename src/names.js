@@ -4,17 +4,18 @@ import { POPULAR } from "./popular.js";
 
 export const ECOSYSTEMS = ["npm", "pypi", "composer"];
 
-const ALIASES = {
+const ALIASES = Object.assign(Object.create(null), {
   npm: "npm", node: "npm", js: "npm", yarn: "npm", pnpm: "npm",
   pypi: "pypi", pip: "pypi", py: "pypi", python: "pypi",
   composer: "composer", packagist: "composer", php: "composer",
-};
+});
 
 export const REGISTRY_NAMES = { npm: "npm", pypi: "PyPI", composer: "Packagist" };
 
 /** Map a user-facing ecosystem name ("pip", "packagist", ...) to npm, pypi or composer. */
 export function ecosystemOf(value) {
-  return ALIASES[String(value).toLowerCase()] ?? null;
+  const key = String(value).toLowerCase();
+  return Object.hasOwn(ALIASES, key) ? ALIASES[key] : null;
 }
 
 /** Canonical form used for de-duplication and registry URLs. */

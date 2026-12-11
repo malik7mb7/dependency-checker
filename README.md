@@ -47,7 +47,7 @@ It covers npm, PyPI and Composer (Packagist) in one tool, with no dependencies.
 - Git, to clone the repository.
 - Network access to `registry.npmjs.org`, `api.npmjs.org`, `pypi.org` and `packagist.org`, or to the mirrors you set with `--registry`.
 
-The code is written for Windows, macOS and Linux. The test suite has been run on Windows. The CI workflow for Ubuntu and Windows has not run yet.
+The code is written for Windows, macOS and Linux. The tests pass in CI on Ubuntu and Windows with Node.js 22 and 24; macOS was added to the CI matrix in 0.1.0. The live registries are not part of the tests (they use recorded answers and a local fake registry).
 
 ## Quick start
 
@@ -385,11 +385,11 @@ The step below is an example for GitHub Actions. It has not been run as part of 
     node-version: 22
 - name: Check direct dependencies
   run: |
-    git clone --depth 1 https://github.com/malik7mb7/dependency-checker.git "$RUNNER_TEMP/dependency-checker"
+    git clone --depth 1 --branch v0.1.0 https://github.com/malik7mb7/dependency-checker.git "$RUNNER_TEMP/dependency-checker"
     node "$RUNNER_TEMP/dependency-checker/src/cli.js" scan . --private @acme --user-agent "acme-ci (ops@example.com)"
 ```
 
-By design, exit code 3 also fails the step, because an unverified package is not a safe package. If you prefer to let a registry outage pass and review it later, accept code 3 in your script and keep the job log.
+`--branch v0.1.0` pins the job to a released version; change the tag when you update. By design, exit code 3 also fails the step, because an unverified package is not a safe package. If you prefer to let a registry outage pass and review it later, accept code 3 in your script and keep the job log.
 
 ## Library API
 
@@ -436,7 +436,7 @@ The module also exports `scanProject`, `similarPopular`, `normalizeName`, `inval
 
 ### Is this related to OWASP Dependency-Check?
 
-No. [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/) finds known vulnerabilities (CVEs) in dependencies. dependency-checker checks that names exist, look for imitations of popular names, and find deprecated or abandoned packages. The two answer different questions and can be used together.
+No. [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/) finds known vulnerabilities (CVEs) in dependencies. dependency-checker checks that names exist, looks for imitations of popular names, and finds deprecated or abandoned packages. The two answer different questions and can be used together.
 
 ### How does it compare to similar tools?
 
